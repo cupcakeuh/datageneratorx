@@ -1,0 +1,49 @@
+{
+  "appId": "com.banktransactiongenerator.app",
+  "productName": "Bank Transaction Data Generator",
+  "directories": {
+    "output": "dist-electron"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "node_modules/**/*"
+  ],
+  "extraResources": [
+    {
+      "from": "electron/assets",
+      "to": "assets"
+    }
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64", "ia32"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64", "ia32"]
+      }
+    ],
+    "verifyUpdateCodeSignature": false
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Bank Transaction Generator"
+  },
+  "portable": {
+    "artifactName": "BankTransactionGenerator-Portable.exe"
+  },
+  "mac": {
+    "target": "dmg",
+    "icon": "electron/assets/icon.png"
+  },
+  "linux": {
+    "target": "AppImage",
+    "icon": "electron/assets/icon.png"
+  }
+}
