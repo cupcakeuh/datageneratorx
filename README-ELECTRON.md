@@ -55,13 +55,15 @@ After building, you'll find the executables in the `dist-electron` folder:
 - `BankTransactionGenerator.dmg` - macOS installer
 
 ### Linux
-- `BankTransactionGenerator.AppImage` - Linux AppImage
+- `BankTransactionGenerator.AppImage` -Linux AppImage
 
 ## Keyboard Shortcuts
 
 - `Ctrl+N` (Cmd+N on Mac) - Generate new data
 - `Ctrl+Shift+C` - Export as CSV
 - `Ctrl+Shift+E` - Export as Excel
+
+
 - `Ctrl+Shift+P` - Export as PDF
 - `Ctrl+Q` (Cmd+Q on Mac) - Quit application
 
